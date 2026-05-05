@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La industria manufacturera en Uruguay</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+          .intro-logo{
+      position: absolute;
+      top: 22px;
+      left: 22px;
+      z-index: 5;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .intro-logo img{
+      height: 28px;        /* ajustá según tu logo */
+      width: auto;
+      opacity: 0.9;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .intro-logo:hover img{
+  opacity: 1;
+  transform: translateY(-1px);
+    }
+
+    @media (max-width: 640px){
+      .intro-logo{
+        top: 16px;
+        left: 16px;
+      }
+
+      .intro-logo img{
+        height: 22px;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="intro">
+      <section id="intro">
+        <a href="/" class="intro-logo">
+          <img src="Logo_blanco.png" alt="ABCData" />
+        </a>
+      </section>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

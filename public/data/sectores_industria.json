@@ -1,0 +1,104 @@
+[
+  {
+    "sector": "Alimentos",
+    "peso": 38.21,
+    "cagr": 3.4303,
+    "cagr_rel": 1.5215
+  },
+  {
+    "sector": "Papel",
+    "peso": 10.57,
+    "cagr": 5.8337,
+    "cagr_rel": 3.9249
+  },
+  {
+    "sector": "Químicos",
+    "peso": 6.74,
+    "cagr": -0.1242,
+    "cagr_rel": -2.033
+  },
+  {
+    "sector": "Bebidas",
+    "peso": 6.56,
+    "cagr": -0.1662,
+    "cagr_rel": -2.075
+  },
+  {
+    "sector": "Refinación petróleo",
+    "peso": 6.12,
+    "cagr": -1.1141,
+    "cagr_rel": -3.0229
+  },
+  {
+    "sector": "Farmacéutica",
+    "peso": 6.06,
+    "cagr": 2.9832,
+    "cagr_rel": 1.0744
+  },
+  {
+    "sector": "Cueros, textiles",
+    "peso": 4.04,
+    "cagr": -7.3684,
+    "cagr_rel": -9.2772
+  },
+  {
+    "sector": "Metal y derivados",
+    "peso": 3.87,
+    "cagr": -5.1055,
+    "cagr_rel": -7.0143
+  },
+  {
+    "sector": "Caucho y plástico",
+    "peso": 3.42,
+    "cagr": 0.4688,
+    "cagr_rel": -1.44
+  },
+  {
+    "sector": "Madera y muebles",
+    "peso": 2.83,
+    "cagr": 0.3597,
+    "cagr_rel": -1.5491
+  },
+  {
+    "sector": "Instalación/reparación maquinaria",
+    "peso": 2.16,
+    "cagr": -5.2009,
+    "cagr_rel": -7.1097
+  },
+  {
+    "sector": "Fabricación vehículos y maquinaria",
+    "peso": 2.09,
+    "cagr": 8.8628,
+    "cagr_rel": 6.954
+  },
+  {
+    "sector": "Minerales no metálicos",
+    "peso": 2.04,
+    "cagr": 3.4036,
+    "cagr_rel": 1.4948
+  },
+  {
+    "sector": "Impresión y grabaciones",
+    "peso": 1.72,
+    "cagr": -3.6044,
+    "cagr_rel": -5.5132
+  },
+  {
+    "sector": "Equipo eléctrico, electrónico e informático",
+    "peso": 1.67,
+    "cagr": 0.4387,
+    "cagr_rel": -1.4701
+  },
+  {
+    "sector": "Productos de tabaco",
+    "peso": 1.36,
+    "cagr": null,
+    "cagr_rel": null
+  },
+  {
+    "sector": "Otras industrias",
+    "peso": 0.55,
+    "cagr": -3.2082,
+    "cagr_rel": -5.117
+  }
+]

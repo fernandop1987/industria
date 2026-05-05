@@ -1,0 +1,30 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --bg: #0f0f0f;
+  --surface: #1a1a1a;
+  --text: #f0ede6;
+  --text-muted: #888;
+  --border: rgba(255,255,255,0.08);
+  --accent: #e8e0d0;
+  --green-strong: #22c55e;
+  --green-mid: #86efac;
+  --green-light: #dcfce7;
+  --neutral: #d1cfc8;
+  --pink-light: #fecdd3;
+  --pink-mid: #fb7185;
+  --pink-strong: #e11d48;
+}
+
+html { font-size: 16px; scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root { min-height: 100vh; }

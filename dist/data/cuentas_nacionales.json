@@ -1,0 +1,79 @@
+[
+  {
+    "sector": "Salud, Educ. y otros",
+    "sector_full": "Salud, Educacion, Actividades inmobiliarias y Otros servicios",
+    "peso": 24.46,
+    "cagr": 0.6046,
+    "is_industria": false
+  },
+  {
+    "sector": "Comercio y Aloj.",
+    "sector_full": "Comercio, Alojamiento y Suministro de comidas y bebidas",
+    "peso": 12.68,
+    "cagr": 1.5321,
+    "is_industria": false
+  },
+  {
+    "sector": "Impuestos netos",
+    "sector_full": "Impuestos menos subvenciones a los productos",
+    "peso": 11.46,
+    "cagr": 1.6216,
+    "is_industria": false
+  },
+  {
+    "sector": "Industria manuf.",
+    "sector_full": "Industria manufacturera",
+    "peso": 10.7,
+    "cagr": 0.9051,
+    "is_industria": true
+  },
+  {
+    "sector": "Transporte y TIC",
+    "sector_full": "Transporte y almacenamiento, Informacion y Comunicaciones",
+    "peso": 9.46,
+    "cagr": 2.1383,
+    "is_industria": false
+  },
+  {
+    "sector": "Act. Profesionales",
+    "sector_full": "Actividades profesionales y Arrendamiento",
+    "peso": 7.57,
+    "cagr": 2.096,
+    "is_industria": false
+  },
+  {
+    "sector": "Agropecuario",
+    "sector_full": "Agropecuario, Pesca y Mineria",
+    "peso": 7.0,
+    "cagr": 2.5757,
+    "is_industria": false
+  },
+  {
+    "sector": "Servicios financieros",
+    "sector_full": "Servicios financieros",
+    "peso": 5.27,
+    "cagr": 1.8297,
+    "is_industria": false
+  },
+  {
+    "sector": "Adm. Pública",
+    "sector_full": "Actividades de administracion publica",
+    "peso": 4.44,
+    "cagr": 0.2304,
+    "is_industria": false
+  },
+  {
+    "sector": "Construcción",
+    "sector_full": "Construccion",
+    "peso": 4.12,
+    "cagr": 1.319,
+    "is_industria": false
+  },
+  {
+    "sector": "Energía",
+    "sector_full": "Energia electrica, Gas y Agua",
+    "peso": 2.83,
+    "cagr": 0.808,
+    "is_industria": false
+  }
+]
